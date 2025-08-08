@@ -45,6 +45,7 @@ from .image import Image, encode_pil_image
 from .pdf import Pdf, encode_pdfplumber_pdf
 from .translation import Translation, TranslationVariableLanguages
 from .video import Video
+from .binary import Binary
 
 
 logger = logging.get_logger(__name__)
@@ -1421,6 +1422,7 @@ _FEATURE_TYPES: dict[str, FeatureType] = {
     Image.__name__: Image,
     Video.__name__: Video,
     Pdf.__name__: Pdf,
+    Binary.__name__: Binary,
 }
 
 
